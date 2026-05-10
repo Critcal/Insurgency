@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.3",
+  "Category": "Games",
+  "Description": "INSURGENCY: LAST RESORT - FPS/RPG prototype project scaffold with Level 1 production plan.",
+  "Modules": [
+    {
+      "Name": "InsurgencyLastResort",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": []
+}
